@@ -1,9 +1,9 @@
 # 💫 Hi 👋, I'm Sneha Padmanabha  
-### CS Undergrad 🚀 | Flutter & Full-Stack Dev | Cloud & DevOps Explorer 🌩️  
+### CS Undergrad 🚀 | Flutter & Full-Stack Dev | Cyber Security Enthusiast🌩️  
 
 ## 👩‍💻 About Me  
-- 🎓 Computer Science undergrad with a strong interest in **web, mobile, and cloud technologies**.  
-- 🌱 Currently enhancing my expertise in **Cloud Computing** and **DevOps**, alongside **Flutter & Full-Stack development**.  
+- 🎓 Computer Science undergrad with a strong interest in **web, mobile, and cyber security**.  
+- 🌱 Currently enhancing my expertise in **Cyber Security** and **DevOps**, alongside **Flutter & Full-Stack development**.  
 - 💡 Passionate about delivering **efficient, scalable, and impactful solutions** through technology.  
 
 ## 🌟 Professional Motto  
